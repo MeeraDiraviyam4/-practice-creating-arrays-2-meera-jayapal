@@ -6,3 +6,13 @@ let arr = Array(7);
 arr.fill("Hello");
 // 3.Log your array and confirm it has seven elements, all set to"Hello".
 console.log(arr);
+
+//Task 2: Update the Array
+
+// 1. Now, fill only part of the array with a different string or number using
+//.fill. For example, you might fill it with “Hi” or 2 or 5. You will need to
+//decide how many slots in the array to change.
+arr.fill("Hi", 2, 5);
+
+// 2. Log your new changes.
+console.log(arr);
